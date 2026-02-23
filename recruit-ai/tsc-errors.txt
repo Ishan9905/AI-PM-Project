@@ -1,0 +1,29 @@
+src/app/(recruiter)/dashboard/page.tsx(5,87): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/app/(recruiter)/dashboard/page.tsx(6,51): error TS2307: Cannot find module '@/components/ui' or its corresponding type declarations.
+src/app/(recruiter)/dashboard/page.tsx(7,73): error TS2307: Cannot find module '@/lib/mock-data' or its corresponding type declarations.
+src/app/(recruiter)/dashboard/page.tsx(8,26): error TS2307: Cannot find module '@/types' or its corresponding type declarations.
+src/app/(recruiter)/dashboard/page.tsx(115,44): error TS7006: Parameter 'j' implicitly has an 'any' type.
+src/app/(recruiter)/dashboard/page.tsx(133,56): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/app/(recruiter)/jobs/page.tsx(5,50): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/app/(recruiter)/jobs/page.tsx(6,53): error TS2307: Cannot find module '@/components/ui' or its corresponding type declarations.
+src/app/(recruiter)/jobs/page.tsx(7,27): error TS2307: Cannot find module '@/lib/mock-data' or its corresponding type declarations.
+src/app/(recruiter)/jobs/page.tsx(8,37): error TS2307: Cannot find module '@/types' or its corresponding type declarations.
+src/app/(recruiter)/jobs/page.tsx(13,70): error TS18046: 'a' is of type 'unknown'.
+src/app/(recruiter)/jobs/page.tsx(13,74): error TS18046: 'b' is of type 'unknown'.
+src/app/(recruiter)/jobs/page.tsx(14,130): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'number'.
+src/app/(recruiter)/jobs/page.tsx(30,78): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/app/(recruiter)/jobs/page.tsx(62,39): error TS7006: Parameter 'j' implicitly has an 'any' type.
+src/app/(recruiter)/jobs/page.tsx(74,129): error TS7006: Parameter 'j' implicitly has an 'any' type.
+src/app/(recruiter)/jobs/page.tsx(103,35): error TS7006: Parameter 'j' implicitly has an 'any' type.
+src/app/(recruiter)/layout.tsx(1,23): error TS2307: Cannot find module '@/components/AppLayout' or its corresponding type declarations.
+src/app/login/page.tsx(5,46): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/app/login/page.tsx(6,24): error TS2307: Cannot find module '@/components/ui' or its corresponding type declarations.
+src/components/AppLayout.tsx(9,8): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/components/AppLayout.tsx(10,47): error TS2307: Cannot find module '@/lib/mock-data' or its corresponding type declarations.
+src/components/AppLayout.tsx(28,13): error TS17001: JSX elements cannot have multiple attributes with the same name.
+src/components/AppLayout.tsx(40,46): error TS7006: Parameter 'n' implicitly has an 'any' type.
+src/components/AppLayout.tsx(87,21): error TS17001: JSX elements cannot have multiple attributes with the same name.
+src/components/AppLayout.tsx(127,61): error TS7006: Parameter 'n' implicitly has an 'any' type.
+src/components/ui.tsx(4,25): error TS2307: Cannot find module 'lucide-react' or its corresponding type declarations.
+src/components/ui.tsx(190,166): error TS2304: Cannot find name 'X'.
+src/lib/mock-data.ts(4,8): error TS2307: Cannot find module '@/types' or its corresponding type declarations.
